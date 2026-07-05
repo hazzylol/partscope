@@ -1,0 +1,1271 @@
+[
+  {
+    "id": "cpu-amd-ryzen-5-5600",
+    "slug": "amd-ryzen-5-5600",
+    "category": "cpu",
+    "brand": "AMD",
+    "model": "Ryzen 5 5600",
+    "specs": "6c/12t · 4.4GHz boost · AM4",
+    "benchmark_score": 52,
+    "region": "US",
+    "currency": "USD",
+    "pricing": {
+      "new": {
+        "asking": 119,
+        "median": 125,
+        "fair_low": 110,
+        "fair_high": 138,
+        "sample_size": 29
+      },
+      "used": {
+        "asking": 72,
+        "median": 80,
+        "fair_low": 70,
+        "fair_high": 88,
+        "sample_size": 27
+      }
+    }
+  },
+  {
+    "id": "cpu-amd-ryzen-5-7600",
+    "slug": "amd-ryzen-5-7600",
+    "category": "cpu",
+    "brand": "AMD",
+    "model": "Ryzen 5 7600",
+    "specs": "6c/12t · 5.1GHz boost · AM5",
+    "benchmark_score": 66,
+    "region": "US",
+    "currency": "USD",
+    "pricing": {
+      "new": {
+        "asking": 179,
+        "median": 205,
+        "fair_low": 180,
+        "fair_high": 226,
+        "sample_size": 55
+      },
+      "used": {
+        "asking": 145,
+        "median": 150,
+        "fair_low": 132,
+        "fair_high": 165,
+        "sample_size": 43
+      }
+    }
+  },
+  {
+    "id": "cpu-amd-ryzen-7-7800x3d",
+    "slug": "amd-ryzen-7-7800x3d",
+    "category": "cpu",
+    "brand": "AMD",
+    "model": "Ryzen 7 7800X3D",
+    "specs": "8c/16t · 3D V-Cache · AM5",
+    "benchmark_score": 88,
+    "region": "US",
+    "currency": "USD",
+    "pricing": {
+      "new": {
+        "asking": 429,
+        "median": 375,
+        "fair_low": 330,
+        "fair_high": 413,
+        "sample_size": 30
+      },
+      "used": {
+        "asking": 299,
+        "median": 310,
+        "fair_low": 273,
+        "fair_high": 341,
+        "sample_size": 42
+      }
+    }
+  },
+  {
+    "id": "cpu-amd-ryzen-7-9800x3d",
+    "slug": "amd-ryzen-7-9800x3d",
+    "category": "cpu",
+    "brand": "AMD",
+    "model": "Ryzen 7 9800X3D",
+    "specs": "8c/16t · 3D V-Cache · AM5",
+    "benchmark_score": 100,
+    "region": "US",
+    "currency": "USD",
+    "pricing": {
+      "new": {
+        "asking": 469,
+        "median": 465,
+        "fair_low": 409,
+        "fair_high": 512,
+        "sample_size": 44
+      },
+      "used": {
+        "asking": 419,
+        "median": 410,
+        "fair_low": 361,
+        "fair_high": 451,
+        "sample_size": 20
+      }
+    }
+  },
+  {
+    "id": "cpu-amd-ryzen-9-9950x3d",
+    "slug": "amd-ryzen-9-9950x3d",
+    "category": "cpu",
+    "brand": "AMD",
+    "model": "Ryzen 9 9950X3D",
+    "specs": "16c/32t · 3D V-Cache · AM5",
+    "benchmark_score": 99,
+    "region": "US",
+    "currency": "USD",
+    "pricing": {
+      "new": {
+        "asking": 949,
+        "median": 660,
+        "fair_low": 581,
+        "fair_high": 726,
+        "sample_size": 42
+      },
+      "used": {
+        "asking": 599,
+        "median": 610,
+        "fair_low": 537,
+        "fair_high": 671,
+        "sample_size": 44
+      }
+    }
+  },
+  {
+    "id": "cpu-intel-core-i3-12100f",
+    "slug": "intel-core-i3-12100f",
+    "category": "cpu",
+    "brand": "Intel",
+    "model": "Core i3-12100F",
+    "specs": "4c/8t · 4.3GHz · LGA1700",
+    "benchmark_score": 40,
+    "region": "US",
+    "currency": "USD",
+    "pricing": {
+      "new": {
+        "asking": 89,
+        "median": 95,
+        "fair_low": 84,
+        "fair_high": 105,
+        "sample_size": 55
+      },
+      "used": {
+        "asking": 49,
+        "median": 60,
+        "fair_low": 53,
+        "fair_high": 66,
+        "sample_size": 24
+      }
+    }
+  },
+  {
+    "id": "cpu-intel-core-i5-12400f",
+    "slug": "intel-core-i5-12400f",
+    "category": "cpu",
+    "brand": "Intel",
+    "model": "Core i5-12400F",
+    "specs": "6c/12t · 4.4GHz · LGA1700",
+    "benchmark_score": 50,
+    "region": "US",
+    "currency": "USD",
+    "pricing": {
+      "new": {
+        "asking": 109,
+        "median": 112,
+        "fair_low": 99,
+        "fair_high": 123,
+        "sample_size": 48
+      },
+      "used": {
+        "asking": 69,
+        "median": 75,
+        "fair_low": 66,
+        "fair_high": 83,
+        "sample_size": 31
+      }
+    }
+  },
+  {
+    "id": "cpu-intel-core-i5-14600k",
+    "slug": "intel-core-i5-14600k",
+    "category": "cpu",
+    "brand": "Intel",
+    "model": "Core i5-14600K",
+    "specs": "14c/20t · 5.3GHz · LGA1700",
+    "benchmark_score": 74,
+    "region": "US",
+    "currency": "USD",
+    "pricing": {
+      "new": {
+        "asking": 244,
+        "median": 255,
+        "fair_low": 224,
+        "fair_high": 281,
+        "sample_size": 46
+      },
+      "used": {
+        "asking": 185,
+        "median": 195,
+        "fair_low": 172,
+        "fair_high": 215,
+        "sample_size": 24
+      }
+    }
+  },
+  {
+    "id": "cpu-intel-core-i7-14700k",
+    "slug": "intel-core-i7-14700k",
+    "category": "cpu",
+    "brand": "Intel",
+    "model": "Core i7-14700K",
+    "specs": "20c/28t · 5.6GHz · LGA1700",
+    "benchmark_score": 82,
+    "region": "US",
+    "currency": "USD",
+    "pricing": {
+      "new": {
+        "asking": 319,
+        "median": 330,
+        "fair_low": 290,
+        "fair_high": 363,
+        "sample_size": 58
+      },
+      "used": {
+        "asking": 239,
+        "median": 250,
+        "fair_low": 220,
+        "fair_high": 275,
+        "sample_size": 28
+      }
+    }
+  },
+  {
+    "id": "gpu-intel-arc-b580",
+    "slug": "intel-arc-b580",
+    "category": "gpu",
+    "brand": "Intel",
+    "model": "Arc B580",
+    "specs": "12GB GDDR6 · 1440p value pick",
+    "benchmark_score": 45,
+    "region": "US",
+    "currency": "USD",
+    "pricing": {
+      "new": {
+        "asking": 259,
+        "median": 265,
+        "fair_low": 233,
+        "fair_high": 292,
+        "sample_size": 28
+      },
+      "used": {
+        "asking": 199,
+        "median": 205,
+        "fair_low": 180,
+        "fair_high": 226,
+        "sample_size": 36
+      }
+    }
+  },
+  {
+    "id": "gpu-nvidia-geforce-rtx-3060",
+    "slug": "nvidia-geforce-rtx-3060",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "model": "GeForce RTX 3060",
+    "specs": "12GB GDDR6",
+    "benchmark_score": 42,
+    "region": "US",
+    "currency": "USD",
+    "pricing": {
+      "new": {
+        "asking": 299,
+        "median": 260,
+        "fair_low": 229,
+        "fair_high": 286,
+        "sample_size": 35
+      },
+      "used": {
+        "asking": 165,
+        "median": 175,
+        "fair_low": 154,
+        "fair_high": 193,
+        "sample_size": 35
+      }
+    }
+  },
+  {
+    "id": "gpu-amd-radeon-rx-6600",
+    "slug": "amd-radeon-rx-6600",
+    "category": "gpu",
+    "brand": "AMD",
+    "model": "Radeon RX 6600",
+    "specs": "8GB GDDR6",
+    "benchmark_score": 38,
+    "region": "US",
+    "currency": "USD",
+    "pricing": {
+      "new": {
+        "asking": 195,
+        "median": 205,
+        "fair_low": 180,
+        "fair_high": 226,
+        "sample_size": 24
+      },
+      "used": {
+        "asking": 118,
+        "median": 140,
+        "fair_low": 123,
+        "fair_high": 154,
+        "sample_size": 51
+      }
+    }
+  },
+  {
+    "id": "gpu-nvidia-geforce-rtx-4060",
+    "slug": "nvidia-geforce-rtx-4060",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "model": "GeForce RTX 4060",
+    "specs": "8GB GDDR6 · DLSS 3",
+    "benchmark_score": 48,
+    "region": "US",
+    "currency": "USD",
+    "pricing": {
+      "new": {
+        "asking": 289,
+        "median": 295,
+        "fair_low": 260,
+        "fair_high": 325,
+        "sample_size": 22
+      },
+      "used": {
+        "asking": 219,
+        "median": 230,
+        "fair_low": 202,
+        "fair_high": 253,
+        "sample_size": 43
+      }
+    }
+  },
+  {
+    "id": "gpu-amd-radeon-rx-7800-xt",
+    "slug": "amd-radeon-rx-7800-xt",
+    "category": "gpu",
+    "brand": "AMD",
+    "model": "Radeon RX 7800 XT",
+    "specs": "16GB GDDR6",
+    "benchmark_score": 62,
+    "region": "US",
+    "currency": "USD",
+    "pricing": {
+      "new": {
+        "asking": 449,
+        "median": 460,
+        "fair_low": 405,
+        "fair_high": 506,
+        "sample_size": 53
+      },
+      "used": {
+        "asking": 349,
+        "median": 360,
+        "fair_low": 317,
+        "fair_high": 396,
+        "sample_size": 27
+      }
+    }
+  },
+  {
+    "id": "gpu-nvidia-geforce-rtx-4070-super",
+    "slug": "nvidia-geforce-rtx-4070-super",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "model": "GeForce RTX 4070 Super",
+    "specs": "12GB GDDR6X · DLSS 3.5",
+    "benchmark_score": 68,
+    "region": "US",
+    "currency": "USD",
+    "pricing": {
+      "new": {
+        "asking": 569,
+        "median": 590,
+        "fair_low": 519,
+        "fair_high": 649,
+        "sample_size": 24
+      },
+      "used": {
+        "asking": 439,
+        "median": 455,
+        "fair_low": 400,
+        "fair_high": 501,
+        "sample_size": 19
+      }
+    }
+  },
+  {
+    "id": "gpu-nvidia-geforce-rtx-5070",
+    "slug": "nvidia-geforce-rtx-5070",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "model": "GeForce RTX 5070",
+    "specs": "12GB GDDR7 · DLSS 4",
+    "benchmark_score": 72,
+    "region": "US",
+    "currency": "USD",
+    "pricing": {
+      "new": {
+        "asking": 549,
+        "median": 560,
+        "fair_low": 493,
+        "fair_high": 616,
+        "sample_size": 28
+      },
+      "used": {
+        "asking": 459,
+        "median": 470,
+        "fair_low": 414,
+        "fair_high": 517,
+        "sample_size": 25
+      }
+    }
+  },
+  {
+    "id": "gpu-amd-radeon-rx-9070-xt",
+    "slug": "amd-radeon-rx-9070-xt",
+    "category": "gpu",
+    "brand": "AMD",
+    "model": "Radeon RX 9070 XT",
+    "specs": "16GB GDDR6 · FSR 4",
+    "benchmark_score": 78,
+    "region": "US",
+    "currency": "USD",
+    "pricing": {
+      "new": {
+        "asking": 619,
+        "median": 650,
+        "fair_low": 572,
+        "fair_high": 715,
+        "sample_size": 36
+      },
+      "used": {
+        "asking": 529,
+        "median": 540,
+        "fair_low": 475,
+        "fair_high": 594,
+        "sample_size": 39
+      }
+    }
+  },
+  {
+    "id": "gpu-nvidia-geforce-rtx-5080",
+    "slug": "nvidia-geforce-rtx-5080",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "model": "GeForce RTX 5080",
+    "specs": "16GB GDDR7 · DLSS 4",
+    "benchmark_score": 90,
+    "region": "US",
+    "currency": "USD",
+    "pricing": {
+      "new": {
+        "asking": 1049,
+        "median": 1080,
+        "fair_low": 950,
+        "fair_high": 1188,
+        "sample_size": 46
+      },
+      "used": {
+        "asking": 879,
+        "median": 900,
+        "fair_low": 792,
+        "fair_high": 990,
+        "sample_size": 36
+      }
+    }
+  },
+  {
+    "id": "gpu-nvidia-geforce-rtx-5090",
+    "slug": "nvidia-geforce-rtx-5090",
+    "category": "gpu",
+    "brand": "NVIDIA",
+    "model": "GeForce RTX 5090",
+    "specs": "32GB GDDR7 · DLSS 4",
+    "benchmark_score": 100,
+    "region": "US",
+    "currency": "USD",
+    "pricing": {
+      "new": {
+        "asking": 3199,
+        "median": 2150,
+        "fair_low": 1892,
+        "fair_high": 2365,
+        "sample_size": 51
+      },
+      "used": {
+        "asking": 1899,
+        "median": 1950,
+        "fair_low": 1716,
+        "fair_high": 2145,
+        "sample_size": 55
+      }
+    }
+  },
+  {
+    "id": "ram-corsair-vengeance-lpx-16gb-2-8-ddr4-3200",
+    "slug": "corsair-vengeance-lpx-16gb-2-8-ddr4-3200",
+    "category": "ram",
+    "brand": "Corsair",
+    "model": "Vengeance LPX 16GB (2×8) DDR4-3200",
+    "specs": "CL16 · AM4/LGA1700",
+    "benchmark_score": 0,
+    "region": "US",
+    "currency": "USD",
+    "pricing": {
+      "new": {
+        "asking": 35,
+        "median": 38,
+        "fair_low": 33,
+        "fair_high": 42,
+        "sample_size": 29
+      },
+      "used": {
+        "asking": 20,
+        "median": 24,
+        "fair_low": 21,
+        "fair_high": 26,
+        "sample_size": 28
+      }
+    }
+  },
+  {
+    "id": "ram-corsair-vengeance-32gb-2-16-ddr4-3600",
+    "slug": "corsair-vengeance-32gb-2-16-ddr4-3600",
+    "category": "ram",
+    "brand": "Corsair",
+    "model": "Vengeance 32GB (2×16) DDR4-3600",
+    "specs": "CL18",
+    "benchmark_score": 0,
+    "region": "US",
+    "currency": "USD",
+    "pricing": {
+      "new": {
+        "asking": 62,
+        "median": 65,
+        "fair_low": 57,
+        "fair_high": 72,
+        "sample_size": 30
+      },
+      "used": {
+        "asking": 40,
+        "median": 44,
+        "fair_low": 39,
+        "fair_high": 48,
+        "sample_size": 40
+      }
+    }
+  },
+  {
+    "id": "ram-kingston-fury-beast-16gb-2-8-ddr5-5600",
+    "slug": "kingston-fury-beast-16gb-2-8-ddr5-5600",
+    "category": "ram",
+    "brand": "Kingston",
+    "model": "Fury Beast 16GB (2×8) DDR5-5600",
+    "specs": "CL36",
+    "benchmark_score": 0,
+    "region": "US",
+    "currency": "USD",
+    "pricing": {
+      "new": {
+        "asking": 54,
+        "median": 56,
+        "fair_low": 49,
+        "fair_high": 62,
+        "sample_size": 57
+      },
+      "used": {
+        "asking": 38,
+        "median": 40,
+        "fair_low": 35,
+        "fair_high": 44,
+        "sample_size": 30
+      }
+    }
+  },
+  {
+    "id": "ram-g-skill-flare-x5-32gb-2-16-ddr5-6000",
+    "slug": "g-skill-flare-x5-32gb-2-16-ddr5-6000",
+    "category": "ram",
+    "brand": "G.Skill",
+    "model": "Flare X5 32GB (2×16) DDR5-6000",
+    "specs": "CL30 · EXPO",
+    "benchmark_score": 0,
+    "region": "US",
+    "currency": "USD",
+    "pricing": {
+      "new": {
+        "asking": 92,
+        "median": 98,
+        "fair_low": 86,
+        "fair_high": 108,
+        "sample_size": 57
+      },
+      "used": {
+        "asking": 69,
+        "median": 74,
+        "fair_low": 65,
+        "fair_high": 81,
+        "sample_size": 36
+      }
+    }
+  },
+  {
+    "id": "ram-g-skill-trident-z5-32gb-2-16-ddr5-6400",
+    "slug": "g-skill-trident-z5-32gb-2-16-ddr5-6400",
+    "category": "ram",
+    "brand": "G.Skill",
+    "model": "Trident Z5 32GB (2×16) DDR5-6400",
+    "specs": "CL32 · RGB",
+    "benchmark_score": 0,
+    "region": "US",
+    "currency": "USD",
+    "pricing": {
+      "new": {
+        "asking": 125,
+        "median": 112,
+        "fair_low": 99,
+        "fair_high": 123,
+        "sample_size": 47
+      },
+      "used": {
+        "asking": 85,
+        "median": 90,
+        "fair_low": 79,
+        "fair_high": 99,
+        "sample_size": 48
+      }
+    }
+  },
+  {
+    "id": "ram-corsair-vengeance-64gb-2-32-ddr5-6000",
+    "slug": "corsair-vengeance-64gb-2-32-ddr5-6000",
+    "category": "ram",
+    "brand": "Corsair",
+    "model": "Vengeance 64GB (2×32) DDR5-6000",
+    "specs": "CL30",
+    "benchmark_score": 0,
+    "region": "US",
+    "currency": "USD",
+    "pricing": {
+      "new": {
+        "asking": 175,
+        "median": 185,
+        "fair_low": 163,
+        "fair_high": 204,
+        "sample_size": 22
+      },
+      "used": {
+        "asking": 129,
+        "median": 139,
+        "fair_low": 122,
+        "fair_high": 153,
+        "sample_size": 33
+      }
+    }
+  },
+  {
+    "id": "storage-crucial-p3-plus-1tb",
+    "slug": "crucial-p3-plus-1tb",
+    "category": "storage",
+    "brand": "Crucial",
+    "model": "P3 Plus 1TB",
+    "specs": "NVMe Gen4 · 5,000MB/s",
+    "benchmark_score": 0,
+    "region": "US",
+    "currency": "USD",
+    "pricing": {
+      "new": {
+        "asking": 52,
+        "median": 55,
+        "fair_low": 48,
+        "fair_high": 61,
+        "sample_size": 57
+      },
+      "used": {
+        "asking": 35,
+        "median": 39,
+        "fair_low": 34,
+        "fair_high": 43,
+        "sample_size": 57
+      }
+    }
+  },
+  {
+    "id": "storage-wd-black-sn850x-1tb",
+    "slug": "wd-black-sn850x-1tb",
+    "category": "storage",
+    "brand": "WD",
+    "model": "Black SN850X 1TB",
+    "specs": "NVMe Gen4 · 7,300MB/s",
+    "benchmark_score": 0,
+    "region": "US",
+    "currency": "USD",
+    "pricing": {
+      "new": {
+        "asking": 74,
+        "median": 78,
+        "fair_low": 69,
+        "fair_high": 86,
+        "sample_size": 28
+      },
+      "used": {
+        "asking": 55,
+        "median": 58,
+        "fair_low": 51,
+        "fair_high": 64,
+        "sample_size": 54
+      }
+    }
+  },
+  {
+    "id": "storage-wd-black-sn850x-2tb",
+    "slug": "wd-black-sn850x-2tb",
+    "category": "storage",
+    "brand": "WD",
+    "model": "Black SN850X 2TB",
+    "specs": "NVMe Gen4 · 7,300MB/s",
+    "benchmark_score": 0,
+    "region": "US",
+    "currency": "USD",
+    "pricing": {
+      "new": {
+        "asking": 125,
+        "median": 132,
+        "fair_low": 116,
+        "fair_high": 145,
+        "sample_size": 34
+      },
+      "used": {
+        "asking": 95,
+        "median": 99,
+        "fair_low": 87,
+        "fair_high": 109,
+        "sample_size": 41
+      }
+    }
+  },
+  {
+    "id": "storage-samsung-990-pro-2tb",
+    "slug": "samsung-990-pro-2tb",
+    "category": "storage",
+    "brand": "Samsung",
+    "model": "990 Pro 2TB",
+    "specs": "NVMe Gen4 · 7,450MB/s",
+    "benchmark_score": 0,
+    "region": "US",
+    "currency": "USD",
+    "pricing": {
+      "new": {
+        "asking": 139,
+        "median": 165,
+        "fair_low": 145,
+        "fair_high": 182,
+        "sample_size": 31
+      },
+      "used": {
+        "asking": 115,
+        "median": 120,
+        "fair_low": 106,
+        "fair_high": 132,
+        "sample_size": 32
+      }
+    }
+  },
+  {
+    "id": "storage-crucial-mx500-1tb",
+    "slug": "crucial-mx500-1tb",
+    "category": "storage",
+    "brand": "Crucial",
+    "model": "MX500 1TB",
+    "specs": "SATA SSD · 560MB/s",
+    "benchmark_score": 0,
+    "region": "US",
+    "currency": "USD",
+    "pricing": {
+      "new": {
+        "asking": 62,
+        "median": 66,
+        "fair_low": 58,
+        "fair_high": 73,
+        "sample_size": 55
+      },
+      "used": {
+        "asking": 42,
+        "median": 46,
+        "fair_low": 40,
+        "fair_high": 51,
+        "sample_size": 42
+      }
+    }
+  },
+  {
+    "id": "storage-seagate-barracuda-4tb",
+    "slug": "seagate-barracuda-4tb",
+    "category": "storage",
+    "brand": "Seagate",
+    "model": "Barracuda 4TB",
+    "specs": "3.5\" HDD · 7200RPM",
+    "benchmark_score": 0,
+    "region": "US",
+    "currency": "USD",
+    "pricing": {
+      "new": {
+        "asking": 79,
+        "median": 82,
+        "fair_low": 72,
+        "fair_high": 90,
+        "sample_size": 52
+      },
+      "used": {
+        "asking": 55,
+        "median": 58,
+        "fair_low": 51,
+        "fair_high": 64,
+        "sample_size": 21
+      }
+    }
+  },
+  {
+    "id": "psu-evga-600-br",
+    "slug": "evga-600-br",
+    "category": "psu",
+    "brand": "EVGA",
+    "model": "600 BR",
+    "specs": "600W · 80+ Bronze",
+    "benchmark_score": 0,
+    "region": "US",
+    "currency": "USD",
+    "pricing": {
+      "new": {
+        "asking": 44,
+        "median": 48,
+        "fair_low": 42,
+        "fair_high": 53,
+        "sample_size": 39
+      },
+      "used": {
+        "asking": 28,
+        "median": 32,
+        "fair_low": 28,
+        "fair_high": 35,
+        "sample_size": 34
+      }
+    }
+  },
+  {
+    "id": "psu-corsair-cx650m",
+    "slug": "corsair-cx650m",
+    "category": "psu",
+    "brand": "Corsair",
+    "model": "CX650M",
+    "specs": "650W · 80+ Bronze · semi-modular",
+    "benchmark_score": 0,
+    "region": "US",
+    "currency": "USD",
+    "pricing": {
+      "new": {
+        "asking": 64,
+        "median": 68,
+        "fair_low": 60,
+        "fair_high": 75,
+        "sample_size": 55
+      },
+      "used": {
+        "asking": 42,
+        "median": 46,
+        "fair_low": 40,
+        "fair_high": 51,
+        "sample_size": 51
+      }
+    }
+  },
+  {
+    "id": "psu-corsair-rm750e",
+    "slug": "corsair-rm750e",
+    "category": "psu",
+    "brand": "Corsair",
+    "model": "RM750e",
+    "specs": "750W · 80+ Gold · fully modular",
+    "benchmark_score": 0,
+    "region": "US",
+    "currency": "USD",
+    "pricing": {
+      "new": {
+        "asking": 94,
+        "median": 99,
+        "fair_low": 87,
+        "fair_high": 109,
+        "sample_size": 32
+      },
+      "used": {
+        "asking": 65,
+        "median": 70,
+        "fair_low": 62,
+        "fair_high": 77,
+        "sample_size": 50
+      }
+    }
+  },
+  {
+    "id": "psu-seasonic-focus-gx-850",
+    "slug": "seasonic-focus-gx-850",
+    "category": "psu",
+    "brand": "Seasonic",
+    "model": "Focus GX-850",
+    "specs": "850W · 80+ Gold · fully modular",
+    "benchmark_score": 0,
+    "region": "US",
+    "currency": "USD",
+    "pricing": {
+      "new": {
+        "asking": 129,
+        "median": 135,
+        "fair_low": 119,
+        "fair_high": 149,
+        "sample_size": 22
+      },
+      "used": {
+        "asking": 92,
+        "median": 98,
+        "fair_low": 86,
+        "fair_high": 108,
+        "sample_size": 49
+      }
+    }
+  },
+  {
+    "id": "psu-corsair-hx1000i",
+    "slug": "corsair-hx1000i",
+    "category": "psu",
+    "brand": "Corsair",
+    "model": "HX1000i",
+    "specs": "1000W · 80+ Platinum",
+    "benchmark_score": 0,
+    "region": "US",
+    "currency": "USD",
+    "pricing": {
+      "new": {
+        "asking": 259,
+        "median": 219,
+        "fair_low": 193,
+        "fair_high": 241,
+        "sample_size": 40
+      },
+      "used": {
+        "asking": 165,
+        "median": 172,
+        "fair_low": 151,
+        "fair_high": 189,
+        "sample_size": 27
+      }
+    }
+  },
+  {
+    "id": "motherboard-msi-pro-a620m-a",
+    "slug": "msi-pro-a620m-a",
+    "category": "motherboard",
+    "brand": "MSI",
+    "model": "PRO A620M-A",
+    "specs": "AM5 · mATX · DDR5",
+    "benchmark_score": 0,
+    "region": "US",
+    "currency": "USD",
+    "pricing": {
+      "new": {
+        "asking": 84,
+        "median": 88,
+        "fair_low": 77,
+        "fair_high": 97,
+        "sample_size": 49
+      },
+      "used": {
+        "asking": 58,
+        "median": 62,
+        "fair_low": 55,
+        "fair_high": 68,
+        "sample_size": 49
+      }
+    }
+  },
+  {
+    "id": "motherboard-msi-mag-b550-tomahawk",
+    "slug": "msi-mag-b550-tomahawk",
+    "category": "motherboard",
+    "brand": "MSI",
+    "model": "MAG B550 Tomahawk",
+    "specs": "AM4 · ATX · DDR4",
+    "benchmark_score": 0,
+    "region": "US",
+    "currency": "USD",
+    "pricing": {
+      "new": {
+        "asking": 125,
+        "median": 132,
+        "fair_low": 116,
+        "fair_high": 145,
+        "sample_size": 53
+      },
+      "used": {
+        "asking": 82,
+        "median": 88,
+        "fair_low": 77,
+        "fair_high": 97,
+        "sample_size": 52
+      }
+    }
+  },
+  {
+    "id": "motherboard-gigabyte-b650-aorus-elite-ax",
+    "slug": "gigabyte-b650-aorus-elite-ax",
+    "category": "motherboard",
+    "brand": "Gigabyte",
+    "model": "B650 Aorus Elite AX",
+    "specs": "AM5 · ATX · WiFi 6E",
+    "benchmark_score": 0,
+    "region": "US",
+    "currency": "USD",
+    "pricing": {
+      "new": {
+        "asking": 185,
+        "median": 195,
+        "fair_low": 172,
+        "fair_high": 215,
+        "sample_size": 27
+      },
+      "used": {
+        "asking": 135,
+        "median": 142,
+        "fair_low": 125,
+        "fair_high": 156,
+        "sample_size": 40
+      }
+    }
+  },
+  {
+    "id": "motherboard-asus-rog-strix-x670e-f",
+    "slug": "asus-rog-strix-x670e-f",
+    "category": "motherboard",
+    "brand": "ASUS",
+    "model": "ROG Strix X670E-F",
+    "specs": "AM5 · ATX · PCIe 5.0",
+    "benchmark_score": 0,
+    "region": "US",
+    "currency": "USD",
+    "pricing": {
+      "new": {
+        "asking": 329,
+        "median": 345,
+        "fair_low": 304,
+        "fair_high": 380,
+        "sample_size": 53
+      },
+      "used": {
+        "asking": 249,
+        "median": 260,
+        "fair_low": 229,
+        "fair_high": 286,
+        "sample_size": 39
+      }
+    }
+  },
+  {
+    "id": "motherboard-msi-pro-b760-p-wifi",
+    "slug": "msi-pro-b760-p-wifi",
+    "category": "motherboard",
+    "brand": "MSI",
+    "model": "PRO B760-P WiFi",
+    "specs": "LGA1700 · ATX · DDR5",
+    "benchmark_score": 0,
+    "region": "US",
+    "currency": "USD",
+    "pricing": {
+      "new": {
+        "asking": 139,
+        "median": 145,
+        "fair_low": 128,
+        "fair_high": 160,
+        "sample_size": 56
+      },
+      "used": {
+        "asking": 98,
+        "median": 104,
+        "fair_low": 92,
+        "fair_high": 114,
+        "sample_size": 27
+      }
+    }
+  },
+  {
+    "id": "motherboard-asus-tuf-gaming-z790-plus-wifi",
+    "slug": "asus-tuf-gaming-z790-plus-wifi",
+    "category": "motherboard",
+    "brand": "ASUS",
+    "model": "TUF Gaming Z790-Plus WiFi",
+    "specs": "LGA1700 · ATX · DDR5",
+    "benchmark_score": 0,
+    "region": "US",
+    "currency": "USD",
+    "pricing": {
+      "new": {
+        "asking": 215,
+        "median": 225,
+        "fair_low": 198,
+        "fair_high": 248,
+        "sample_size": 53
+      },
+      "used": {
+        "asking": 159,
+        "median": 168,
+        "fair_low": 148,
+        "fair_high": 185,
+        "sample_size": 46
+      }
+    }
+  },
+  {
+    "id": "case-montech-air-903-max",
+    "slug": "montech-air-903-max",
+    "category": "case",
+    "brand": "Montech",
+    "model": "AIR 903 MAX",
+    "specs": "ATX · mesh front · 4 fans included",
+    "benchmark_score": 0,
+    "region": "US",
+    "currency": "USD",
+    "pricing": {
+      "new": {
+        "asking": 69,
+        "median": 72,
+        "fair_low": 63,
+        "fair_high": 79,
+        "sample_size": 52
+      },
+      "used": {
+        "asking": 45,
+        "median": 48,
+        "fair_low": 42,
+        "fair_high": 53,
+        "sample_size": 22
+      }
+    }
+  },
+  {
+    "id": "case-corsair-4000d-airflow",
+    "slug": "corsair-4000d-airflow",
+    "category": "case",
+    "brand": "Corsair",
+    "model": "4000D Airflow",
+    "specs": "ATX · mesh front",
+    "benchmark_score": 0,
+    "region": "US",
+    "currency": "USD",
+    "pricing": {
+      "new": {
+        "asking": 89,
+        "median": 95,
+        "fair_low": 84,
+        "fair_high": 105,
+        "sample_size": 19
+      },
+      "used": {
+        "asking": 62,
+        "median": 66,
+        "fair_low": 58,
+        "fair_high": 73,
+        "sample_size": 27
+      }
+    }
+  },
+  {
+    "id": "case-nzxt-h5-flow",
+    "slug": "nzxt-h5-flow",
+    "category": "case",
+    "brand": "NZXT",
+    "model": "H5 Flow",
+    "specs": "ATX · airflow layout",
+    "benchmark_score": 0,
+    "region": "US",
+    "currency": "USD",
+    "pricing": {
+      "new": {
+        "asking": 94,
+        "median": 92,
+        "fair_low": 81,
+        "fair_high": 101,
+        "sample_size": 36
+      },
+      "used": {
+        "asking": 60,
+        "median": 64,
+        "fair_low": 56,
+        "fair_high": 70,
+        "sample_size": 31
+      }
+    }
+  },
+  {
+    "id": "case-fractal-design-north",
+    "slug": "fractal-design-north",
+    "category": "case",
+    "brand": "Fractal Design",
+    "model": "North",
+    "specs": "ATX · walnut front",
+    "benchmark_score": 0,
+    "region": "US",
+    "currency": "USD",
+    "pricing": {
+      "new": {
+        "asking": 145,
+        "median": 129,
+        "fair_low": 114,
+        "fair_high": 142,
+        "sample_size": 54
+      },
+      "used": {
+        "asking": 95,
+        "median": 100,
+        "fair_low": 88,
+        "fair_high": 110,
+        "sample_size": 24
+      }
+    }
+  },
+  {
+    "id": "case-lian-li-o11-dynamic-evo",
+    "slug": "lian-li-o11-dynamic-evo",
+    "category": "case",
+    "brand": "Lian Li",
+    "model": "O11 Dynamic EVO",
+    "specs": "ATX · dual chamber",
+    "benchmark_score": 0,
+    "region": "US",
+    "currency": "USD",
+    "pricing": {
+      "new": {
+        "asking": 149,
+        "median": 155,
+        "fair_low": 136,
+        "fair_high": 171,
+        "sample_size": 54
+      },
+      "used": {
+        "asking": 109,
+        "median": 115,
+        "fair_low": 101,
+        "fair_high": 127,
+        "sample_size": 29
+      }
+    }
+  }
+]

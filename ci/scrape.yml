@@ -1,0 +1,37 @@
+# Scheduled price refresh — runs the scraper skeletons on GitHub Actions free
+# tier every 12 hours. Stays a no-op until you configure a real retailer in
+# scrapers/example-scraper.js and add the secrets below to the repo:
+#   MONGODB_URI  - MongoDB Atlas M0 connection string
+#   EBAY_APP_ID  - eBay developer App ID (free tier, used-price source)
+name: scrape-prices
+
+on:
+  schedule:
+    - cron: '0 */12 * * *'
+  workflow_dispatch: {}
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - run: npm ci
+
+      - name: Scrape new prices
+        run: node scrapers/example-scraper.js
+        env:
+          MONGODB_URI: ${{ secrets.MONGODB_URI }}
+          EBAY_APP_ID: ${{ secrets.EBAY_APP_ID }}
+
+      - name: Recompute 30-day aggregates
+        if: always()
+        run: node scrapers/aggregate.js
+        env:
+          MONGODB_URI: ${{ secrets.MONGODB_URI }}
